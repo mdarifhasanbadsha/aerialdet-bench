@@ -1,0 +1,35 @@
+{
+  "yolov8n": {
+    "size_ap": {
+      "AP": 0.2013,
+      "AP50": 0.3653,
+      "AP75": 0.1908,
+      "AP_small": 0.1471,
+      "AP_medium": 0.3415,
+      "AP_large": 0.5829
+    },
+    "train_min": 27.8
+  },
+  "yolov8s": {
+    "size_ap": {
+      "AP": 0.2258,
+      "AP50": 0.4048,
+      "AP75": 0.2097,
+      "AP_small": 0.1779,
+      "AP_medium": 0.3643,
+      "AP_large": 0.4861
+    },
+    "train_min": 40.2
+  },
+  "yolov8m": {
+    "size_ap": {
+      "AP": 0.2461,
+      "AP50": 0.4319,
+      "AP75": 0.2374,
+      "AP_small": 0.1992,
+      "AP_medium": 0.3863,
+      "AP_large": 0.5354
+    },
+    "train_min": 79.7
+  }
+}

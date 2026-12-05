@@ -1,0 +1,7 @@
+data/
+runs/
+outputs/
+__pycache__/
+*.pyc
+*.pt
+outputs/_ann/
